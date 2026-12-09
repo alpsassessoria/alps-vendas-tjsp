@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALPS Concursos | Plataforma TJ-SP Escrevente Técnico Judiciário</title>
+<meta name="description" content="Prepare-se para o TJ-SP Escrevente Técnico Judiciário com método prático de quem já foi aprovado 3x no TJ-SP. E-book Grátis, 10 Módulos de Lei Seca + Banco de Questões VUNESP e Simulado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --onix: #0F1115;
+    --onix-2: #161B24;
+    --dourado: #D4AF37;
+    --dourado-claro: #F3E5AB;
+    --petroleo: #1E3A5F;
+    --petroleo-dark: #13263E;
+    --gelo: #F1F5F9;
+    --branco: #FFFFFF;
+    --grafite: #1E293B;
+    --cinza: #475569;
+    --verde: #16A34A;
+    --verde-dark: #15803D;
+    --borda: #CBD5E1;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--gelo);
+    color: var(--grafite);
+    line-height: 1.6;
+  }
+
+  /* TOPBAR */
+  .topbar {
+    background: var(--onix);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    padding: 12px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .topbar-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--branco);
+  }
+  .brand-badge {
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 2px solid var(--dourado);
+    background: rgba(212, 175, 55, 0.12);
+    color: var(--dourado);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900; font-size: 13px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .brand-text strong { font-family: 'Montserrat', sans-serif; font-size: 0.98rem; display: block; line-height: 1.1; }
+  .brand-text span { font-size: 0.72rem; color: var(--dourado-claro); }
+  .topbar-actions { display: flex; align-items: center; gap: 10px; }
+
+  /* BOTÕES */
+  .btn {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    border-radius: 10px;
+    padding: 13px 22px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+    text-align: center;
+  }
+  .btn:hover { transform: translateY(-2px); filter: brightness(1.04); }
+  .btn-gold {
+    background: linear-gradient(135deg, #E5C158 0%, #D4AF37 100%);
+    color: var(--onix);
+    box-shadow: 0 8px 22px rgba(212, 175, 55, 0.35);
+  }
+  .btn-green {
+    background: linear-gradient(135deg, #22C55E 0%, #16A34A 100%);
+    color: var(--branco);
+    box-shadow: 0 8px 22px rgba(22, 163, 74, 0.35);
+  }
+  .btn-pulse { animation: pulseGlow 2.2s infinite; }
+  @keyframes pulseGlow {
+    0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.55); }
+    70% { box-shadow: 0 0 0 14px rgba(212, 175, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+  }
+  .btn-outline-light {
+    background: transparent;
+    color: var(--branco);
+    border: 1.5px solid rgba(255,255,255,0.35);
+    padding: 8px 14px;
+    font-size: 0.78rem;
+  }
+  .btn-outline-light:hover { border-color: var(--dourado); color: var(--dourado); }
+  .btn-primary {
+    background: var(--petroleo);
+    color: var(--branco);
+  }
+  .btn-full { width: 100%; }
+
+  /* HERO */
+  .hero {
+    background: radial-gradient(circle at top right, #1E3A5F 0%, #0F1115 62%);
+    color: var(--branco);
+    padding: 64px 20px 72px;
+    border-bottom: 4px solid var(--dourado);
+  }
+  .hero-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .eyebrow {
+    display: inline-block;
+    background: rgba(212, 175, 55, 0.14);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    color: var(--dourado-claro);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(1.9rem, 4.2vw, 3.05rem);
+    line-height: 1.15;
+    font-weight: 900;
+    margin-bottom: 18px;
+  }
+  .hero h1 span { color: var(--dourado); }
+  .hero p.lead {
+    max-width: 760px;
+    margin: 0 auto 28px;
+    font-size: 1.06rem;
+    color: #CBD5E1;
+  }
+  .hero-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 34px;
+  }
+  .hero-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 14px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .metric {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 12px;
+    padding: 16px 12px;
+  }
+  .metric strong {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.45rem;
+    color: var(--dourado);
+  }
+  .metric span { font-size: 0.8rem; color: #E2E8F0; }
+
+  /* SEÇÕES GERAIS */
+  section.block { padding: 60px 20px; }
+  section.block.dark { background: var(--onix); color: var(--branco); }
+  section.block.white { background: var(--branco); }
+  .container { max-width: 1180px; margin: 0 auto; }
+  .sec-title {
+    text-align: center;
+    margin-bottom: 38px;
+  }
+  .sec-title h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
+    color: var(--petroleo);
+    margin-bottom: 10px;
+  }
+  section.block.dark .sec-title h2 { color: var(--branco); }
+  .sec-title p { color: var(--cinza); max-width: 680px; margin: 0 auto; }
+  section.block.dark .sec-title p { color: #CBD5E1; }
+
+  /* CARDS DE RECURSOS */
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+  }
+  .feature-card {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-top: 4px solid var(--petroleo);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 6px 18px rgba(15,17,21,0.05);
+  }
+  .feature-card .icon { font-size: 1.8rem; margin-bottom: 10px; }
+  .feature-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.05rem;
+    color: var(--petroleo);
+    margin-bottom: 8px;
+  }
+  .feature-card p { font-size: 0.9rem; color: var(--cinza); }
+
+  /* PLANOS / PREÇOS */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+    gap: 20px;
+    align-items: stretch;
+  }
+  .plan-card {
+    background: var(--branco);
+    border: 2px solid var(--borda);
+    border-radius: 16px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: 0 10px 26px rgba(15,17,21,0.08);
+  }
+  .plan-card.free-tier {
+    border-color: var(--verde);
+    background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%);
+  }
+  .plan-card.featured {
+    border-color: var(--dourado);
+    background: linear-gradient(180deg, #FFFDF5 0%, #FFFFFF 100%);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(212, 175, 55, 0.22);
+  }
+  .plan-tag {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--dourado);
+    color: var(--onix);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 900;
+    padding: 4px 12px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .plan-tag.green {
+    background: var(--verde);
+    color: var(--branco);
+  }
+
+  /* ESPAÇO PARA FOTO / CAPA DO PRODUTO */
+  .product-photo {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 12px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #0F1115 0%, #1E3A5F 100%);
+    border: 1.5px dashed rgba(212, 175, 55, 0.55);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .product-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .product-photo .photo-placeholder {
+    text-align: center;
+    color: var(--dourado-claro);
+    padding: 12px;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+  .product-photo .photo-placeholder span {
+    display: block;
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+  }
+
+  .plan-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.12rem;
+    color: var(--petroleo);
+    margin-bottom: 6px;
+  }
+  .plan-desc { font-size: 0.84rem; color: var(--cinza); margin-bottom: 16px; min-height: 42px; }
+  .price-box {
+    background: var(--gelo);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  .price-old { font-size: 0.82rem; color: #64748B; text-decoration: line-through; display: block; }
+  .price-main {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.9rem;
+    font-weight: 900;
+    color: var(--onix);
+    line-height: 1.15;
+  }
+  .price-main.free { color: var(--verde-dark); }
+  .price-sub { font-size: 0.76rem; color: var(--verde-dark); font-weight: 700; }
+  .plan-list {
+    list-style: none;
+    margin-bottom: 20px;
+    flex: 1;
+  }
+  .plan-list li {
+    font-size: 0.85rem;
+    padding: 6px 0;
+    border-bottom: 1px dashed #E2E8F0;
+    display: flex;
+    gap: 8px;
+  }
+  .plan-list li:last-child { border-bottom: none; }
+
+  /* MENTOR */
+  .mentor-box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    background: var(--onix-2);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 16px;
+    padding: 30px;
+  }
+  .mentor-box h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--dourado);
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+  .mentor-box p { color: #E2E8F0; margin-bottom: 12px; font-size: 0.95rem; }
+  .mentor-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .mentor-badges span {
+    background: rgba(212, 175, 55, 0.14);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: var(--dourado-claro);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  /* GARANTIA */
+  .guarantee-box {
+    background: #FEF9E7;
+    border: 2px solid var(--dourado);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    max-width: 820px;
+    margin: 0 auto;
+  }
+  .guarantee-box h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--onix);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+  }
+
+  /* FAQ */
+  .faq-list { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+  details.faq-item {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 16px 20px;
+  }
+  details.faq-item summary {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: var(--petroleo);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  details.faq-item summary::after { content: "+"; font-size: 1.2rem; color: var(--dourado); }
+  details.faq-item[open] summary::after { content: "−"; }
+  details.faq-item p { margin-top: 10px; font-size: 0.9rem; color: var(--cinza); }
+
+  /* FOOTER */
+  footer {
+    background: var(--onix);
+    color: #94A3B8;
+    padding: 36px 20px;
+    font-size: 0.8rem;
+    text-align: center;
+    border-top: 3px solid var(--dourado);
+  }
+  footer a { color: var(--dourado-claro); text-decoration: none; }
+  footer .disclaimer {
+    max-width: 860px;
+    margin: 14px auto 0;
+    font-size: 0.74rem;
+    color: #64748B;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 640px) {
+    .topbar-actions .hide-sm { display: none; }
+    .hero { padding: 46px 16px 54px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPO -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="brand">
+      <div class="brand-badge">ALPS</div>
+      <div class="brand-text">
+        <strong>ALPS CONCURSOS</strong>
+        <span>Você voando alto • TJ-SP</span>
+      </div>
+    </a>
+    <div class="topbar-actions">
+      <a href="#planos" class="btn btn-gold" style="padding:8px 14px; font-size:0.78rem;">Ver Planos</a>
+      <a href="https://escrevente-tjsp-six.vercel.app" target="_blank" class="btn btn-outline-light hide-sm">🔒 Já sou Aluno</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">🚀 Plataforma Web + App no Celular • TJ-SP Escrevente</div>
+    <h1>Estude para o <span>TJ-SP Escrevente</span> com quem já passou 3x na prova</h1>
+    <p class="lead">
+      Chega de PDFs infinitos e videoaulas que não acabam nunca. Tenha acesso à plataforma direta ao ponto da <b>ALPS Concursos</b>:
+      <b>10 Módulos esquematizados</b> com foco em Lei Seca + <b>Banco de Questões de Direito V/F padrão VUNESP</b> e Simulado cronometrado.
+    </p>
+    <div class="hero-cta-row">
+      <a href="#planos" class="btn btn-gold btn-pulse">🔥 Quero Garantir Meu Acesso</a>
+      <a href="#o-que-recebe" class="btn btn-outline-light" style="padding:13px 22px; font-size:0.9rem;">Ver o que tem na Plataforma</a>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric"><strong>10 Módulos</strong><span>Lei seca e pontos quentes</span></div>
+      <div class="metric"><strong>Banco V/F</strong><span>Foco em pegadinhas VUNESP</span></div>
+      <div class="metric"><strong>App no Celular</strong><span>Estude em qualquer lugar</span></div>
+      <div class="metric"><strong>1 Ano</strong><span>Acesso imediato após aprovação</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ RECEBE -->
+<section class="block" id="o-que-recebe">
+  <div class="container">
+    <div class="sec-title">
+      <h2>Tudo organizado para quem trabalha, tem família e precisa render</h2>
+      <p>Uma plataforma leve, rápida e feita para o seu dia a dia — funciona no computador, tablet ou instalada como aplicativo no celular.</p>
+    </div>
+    <div class="grid-3">
+      <div class="feature-card">
+        <div class="icon">📘</div>
+        <h3>Curso de 10 Módulos Direto ao Ponto</h3>
+        <p>Direito Penal, Processo Penal, Processo Civil, Constitucional, Administrativo, Normas da Corregedoria e Estatuto dos Funcionários Públicos sem enrolação.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🎯</div>
+        <h3>Banco de Questões &amp; Simulado</h3>
+        <p>Treine com questões inéditas e comentadas no estilo exato das pegadinhas da VUNESP, com gabarito fundamentado na letra da lei.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">⚡</div>
+        <h3>Resumos, Prazos &amp; Revisão Rápida</h3>
+        <p>Quadros de prazos, competências e artigos mais cobrados para você revisar nos intervalos do trabalho ou na reta final antes da prova.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS E PREÇOS -->
+<section class="block white" id="planos">
+  <div class="container">
+    <div class="sec-title">
+      <h2>Escolha o seu plano e comece hoje mesmo</h2>
+      <p>Comece gratuitamente com nosso E-book para Iniciantes ou garanta seu acesso completo à plataforma ALPS Concursos.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- PRODUTO 0: E-BOOK PARA INICIANTES (GRÁTIS) -->
+      <div class="plan-card free-tier">
+        <div class="plan-tag green">🎁 100% Gratuito</div>
+        <div class="product-photo">
+          <!-- TROQUE "capa-ebook.jpg" PELO NOME DA SUA FOTO NA MESMA PASTA -->
+          <img src="capa-ebook.jpg" alt="Capa E-book para Iniciantes ALPS Concursos" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <div class="photo-placeholder" style="display:none;">
+            <span>📖</span>
+            Foto do E-book<br><small>(capa-ebook.jpg)</small>
+          </div>
+        </div>
+        <h3>📖 E-book para Iniciantes</h3>
+        <p class="plan-desc">Guia prático com o método ALPS para começar do zero nos concursos públicos sem perder tempo.</p>
+        <div class="price-box">
+          <span class="price-old">De R$ 19,90</span>
+          <div class="price-main free">R$ 0<small style="font-size:1rem;">,00</small> <span style="font-size:0.9rem;">(GRÁTIS)</span></div>
+          <span class="price-sub">Acesso gratuito • Download imediato</span>
+        </div>
+        <ul class="plan-list">
+          <li>✅ Método prático para quem trabalha e tem pouco tempo</li>
+          <li>✅ Como montar sua rotina diária de estudos</li>
+          <li>✅ Estratégia do Funil dos 3%</li>
+          <li>✅ Leitura rápida no celular ou PC</li>
+        </ul>
+        <a href="#" class="btn btn-green btn-full js-buy-btn" data-plan="ebook">🎁 Baixar E-book Grátis</a>
+      </div>
+
+      <!-- PLANO 1: BANCO DE QUESTÕES - DIREITO TJ-SP -->
+      <div class="plan-card">
+        <div class="product-photo">
+          <!-- TROQUE "capa-banco.jpg" PELO NOME DA SUA FOTO NA MESMA PASTA -->
+          <img src="capa-banco.jpg" alt="Capa Banco de Questões TJ-SP" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <div class="photo-placeholder" style="display:none;">
+            <span>🎯</span>
+            Foto do Produto<br><small>(capa-banco.jpg)</small>
+          </div>
+        </div>
+        <h3>🎯 Banco de Questões</h3>
+        <p class="plan-desc">Ideal para quem já estuda a teoria e quer massificar questões e simulados padrão VUNESP.</p>
+        <div class="price-box">
+          <span class="price-old">De R$ 97,00</span>
+          <div class="price-main">R$ 37<small style="font-size:1rem;">,00</small></div>
+          <span class="price-sub">Pagamento único • Acesso por 1 ano</span>
+        </div>
+        <ul class="plan-list">
+          <li>✅ Banco de Questões V/F padrão VUNESP</li>
+          <li>✅ Simulado cronometrado na plataforma</li>
+          <li>✅ Fundamentação literal dos artigos</li>
+          <li>✅ Acesso no PC e App no Celular</li>
+        </ul>
+        <a href="#" class="btn btn-primary btn-full js-buy-btn" data-plan="banco">Quero o Banco de Questões</a>
+      </div>
+
+      <!-- PLANO 2: COMBO COMPLETO (DESTAQUE) -->
+      <div class="plan-card featured">
+        <div class="plan-tag">🏆 Mais Vendido</div>
+        <div class="product-photo">
+          <!-- TROQUE "capa-combo.jpg" PELO NOME DA SUA FOTO NA MESMA PASTA -->
+          <img src="capa-combo.jpg" alt="Capa Combo Completo TJ-SP" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <div class="photo-placeholder" style="display:none;">
+            <span>🚀</span>
+            Foto do Produto<br><small>(capa-combo.jpg)</small>
+          </div>
+        </div>
+        <h3>🚀 Combo Completo TJ-SP</h3>
+        <p class="plan-desc">A preparação completa da ALPS Concursos: 10 Módulos + Resumos + Banco de Questões e Simulado.</p>
+        <div class="price-box">
+          <span class="price-old">De R$ 247,00</span>
+          <div class="price-main">R$ 97<small style="font-size:1rem;">,00</small></div>
+          <span class="price-sub">Pagamento único • Pix ou Cartão • 1 ano</span>
+        </div>
+        <ul class="plan-list">
+          <li>✅ <b>Todos os 10 Módulos</b> de Legislação TJ-SP</li>
+          <li>✅ <b>Banco de Questões V/F</b> + Simulado</li>
+          <li>✅ <b>Esquemas de Resumos e Prazos</b></li>
+          <li>✅ Atualizações legislativas durante 1 ano</li>
+          <li>✅ Acesso no PC e App no Celular (PWA)</li>
+        </ul>
+        <a href="#" class="btn btn-gold btn-pulse btn-full js-buy-btn" data-plan="combo">🔥 Quero o Combo Completo</a>
+      </div>
+
+      <!-- PLANO 3: MÓDULOS -->
+      <div class="plan-card">
+        <div class="product-photo">
+          <!-- TROQUE "capa-modulos.jpg" PELO NOME DA SUA FOTO NA MESMA PASTA -->
+          <img src="capa-modulos.jpg" alt="Capa Curso de 10 Módulos TJ-SP" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <div class="photo-placeholder" style="display:none;">
+            <span>📘</span>
+            Foto do Produto<br><small>(capa-modulos.jpg)</small>
+          </div>
+        </div>
+        <h3>📘 Curso de 10 Módulos</h3>
+        <p class="plan-desc">Ideal para dominar toda a parte de Direito e Normas da Corregedoria com foco em lei seca.</p>
+        <div class="price-box">
+          <span class="price-old">De R$ 167,00</span>
+          <div class="price-main">R$ 67<small style="font-size:1rem;">,00</small></div>
+          <span class="price-sub">Pagamento único • Acesso por 1 ano</span>
+        </div>
+        <ul class="plan-list">
+          <li>✅ Todos os 10 Módulos esquematizados</li>
+          <li>✅ Quadros de Resumos e Prazos</li>
+          <li>✅ Foco total na incidência da VUNESP</li>
+          <li>✅ Acesso no PC e App no Celular</li>
+        </ul>
+        <a href="#" class="btn btn-primary btn-full js-buy-btn" data-plan="modulos">Quero o Curso de Módulos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE O MENTOR -->
+<section class="block dark">
+  <div class="container">
+    <div class="mentor-box">
+      <div>
+        <h3>Quem criou a ALPS Concursos?</h3>
+        <p>
+          Olá! Eu sou <b>André Luiz Pinto Santos</b>, Escrevente Técnico Judiciário do <b>TJ-SP</b> e servidor público há mais de 11 anos.
+          Ao longo da minha trajetória, fui aprovado em cerca de <b>20 concursos públicos</b> — incluindo <b>3 aprovações para Escrevente do TJ-SP</b>, além de MP-SP, TRF-3, TCE-SP, Correios e diversas Prefeituras e Câmaras.
+        </p>
+        <p>
+          Criei a <b>ALPS Concursos</b> com uma metodologia pé no chão, feita para pessoas reais que trabalham, têm família e não podem perder tempo com material genérico. Aqui você estuda exatamente o que cai na prova.
+        </p>
+        <div class="mentor-badges">
+          <span>⚖️ Escrevente TJ-SP (3x aprovado)</span>
+          <span>🏛️ +11 anos de Serviço Público</span>
+          <span>🏆 ~20 Aprovações em Concursos</span>
+          <span>📲 @alps.concursos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="block white">
+  <div class="container">
+    <div class="guarantee-box">
+      <h3>🛡️ Garantia Incondicional de 7 Dias</h3>
+      <p>
+        Você tem 7 dias completos para testar a plataforma, navegar pelos módulos e resolver questões.
+        Se por qualquer motivo achar que não é para você, basta enviar uma mensagem para <b>alps.assessoria@gmail.com</b> e devolvemos 100% do seu valor, sem burocracia.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="block" id="faq">
+  <div class="container">
+    <div class="sec-title">
+      <h2>Dúvidas Frequentes</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Como recebo meu acesso após o pagamento?</summary>
+        <p>Assim que o pagamento for confirmado, você recebe seu e-mail e chave individual de acesso para entrar imediatamente em <b>escrevente-tjsp-six.vercel.app</b>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Funciona no celular e no computador?</summary>
+        <p>Sim! A plataforma é 100% responsiva e pode ser instalada diretamente na tela inicial do seu Android ou iPhone como um aplicativo.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Por quanto tempo terei acesso ao material?</summary>
+        <p>Seu acesso é válido por <b>1 ano (365 dias)</b> a partir da data da compra, incluindo atualizações legislativas feitas na plataforma nesse período.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Posso começar por um plano menor e fazer upgrade depois?</summary>
+        <p>Sim! Se você adquirir apenas o Banco de Questões ou apenas os Módulos, pode solicitar o upgrade para o Combo Completo a qualquer momento falando com nosso suporte.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="container">
+    <p><b>ALPS Concursos</b> — Você voando alto</p>
+    <p style="margin-top:6px;">
+      Instagram: <a href="https://instagram.com/alps.concursos" target="_blank">@alps.concursos</a> •
+      YouTube: <a href="https://www.youtube.com/@ALPS.CONCURSOS" target="_blank">@ALPS.CONCURSOS</a> •
+      Suporte: <a href="mailto:alps.assessoria@gmail.com">alps.assessoria@gmail.com</a>
+    </p>
+    <p class="disclaimer">
+      Aviso Legal: A ALPS Concursos é uma iniciativa independente de preparação para concursos públicos e não possui vínculo oficial com o Tribunal de Justiça do Estado de São Paulo (TJ-SP) ou com a Fundação VUNESP. Os resultados dependem da dedicação e do estudo individual de cada candidato. Seus dados são tratados em conformidade com a LGPD (Lei nº 13.709/2018) exclusivamente para liberação de acesso e suporte ao aluno.
+    </p>
+  </div>
+</footer>
+
+<script>
+  /**
+   * CONFIGURAÇÃO DOS BOTÕES DE COMPRA (EDITE APENAS AQUI!)
+   * ------------------------------------------------------
+   * Opção A (Venda direta no WhatsApp): coloque seu número com DDD em WHATSAPP_NUMBER (ex: "5516999999999").
+   * Opção B (Link direto / Mercado Pago / Asaas / Kiwify): cole o link em LINKS abaixo.
+   * Se o link estiver vazio (""), o botão abre automaticamente o WhatsApp com mensagem pronta!
+   */
+  const ALPS_SALES_CONFIG = {
+    WHATSAPP_NUMBER: "5516991666690", // <-- TROQUE PELO SEU WHATSAPP COM DDD
+    LINKS: {
+      ebook: "",   // <-- Opcional: cole aqui o link direto do E-book Grátis (ou deixe vazio para entregar no WhatsApp)
+      banco: "",   // <-- Opcional: cole aqui o link de pagamento do Banco de Questões
+      modulos: "", // <-- Opcional: cole aqui o link de pagamento do Curso de 10 Módulos
+      combo: ""    // <-- Opcional: cole aqui o link de pagamento do Combo Completo
+    }
+  };
+
+  const PLAN_MESSAGES = {
+    ebook: "Olá, Prof. André! Quero receber o E-book para Iniciantes GRÁTIS da ALPS Concursos!",
+    banco: "Olá, Prof. André! Quero garantir meu acesso ao Banco de Questões TJ-SP (R$ 37,00) da ALPS Concursos.",
+    modulos: "Olá, Prof. André! Quero garantir meu acesso ao Curso de 10 Módulos TJ-SP (R$ 67,00) da ALPS Concursos.",
+    combo: "Olá, Prof. André! Quero garantir meu acesso ao Combo Completo TJ-SP (R$ 97,00) da ALPS Concursos!"
+  };
+
+  document.querySelectorAll(".js-buy-btn").forEach((btn) => {
+    const plan = btn.getAttribute("data-plan");
+    const customLink = (ALPS_SALES_CONFIG.LINKS[plan] || "").trim();
+    if (customLink) {
+      btn.href = customLink;
+      btn.target = "_blank";
+    } else {
+      const msg = PLAN_MESSAGES[plan] || "Olá! Quero garantir meu acesso à ALPS Concursos.";
+      btn.href = `https://wa.me/${ALPS_SALES_CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+      btn.target = "_blank";
+    }
+  });
+</script>
+</body>
+</html>
